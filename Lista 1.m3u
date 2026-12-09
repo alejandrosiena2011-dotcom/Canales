@@ -46,6 +46,8 @@ https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/1pQPxu3.png",Discovery Turbo Latin America (1080p)
 http://38.134.250.110:8000/play/a01y/index.m3u8
+EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet Latin America HD (1080p)
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-68dcb497250f81dfec9091d7" tvg-name="Monstruos De Rio" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3e935eb3-3c68-41ee-8e2e-5b8c37a1fbf1/023_FAST-RM-latam_LOGO_1500x100-DARK-Plex.png" channel-id="608049aefa2b8ae93c2c3a63-68dcb497250f81dfec9091d7",Monstruos de Rio (Plex)
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68dcb497250f81dfec9091d7/?X-Plex-Token=1Fk5Rb2vKTc7nogVK7n9
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/3e935eb3-3c68-41ee-8e2e-5b8c37a1fbf1/023_FAST-RM-latam_LOGO_1500x100-DARK-Plex.png",Monstruos de Rio (Pluto)
